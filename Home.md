@@ -1,22 +1,31 @@
+Welcome to the **UltrasonicSystem** 
 
-This wiki explains how to build a small ultrasonic system which can be used by hobbyists for:
+This wiki describes building an ultrasonic system capable of:
 
+* Levitation
 * Mixing
 * Cell disruption
-* Levitation
 * Cavitation experiments
 * Ultrasonic chemistry
-* ...and other tasks
+* ...and many other uses
 
 The system consists of a transducer, a tuned aluminum horn, an ATX supply for power, an SMPS
-transformer from a second power supply, a PCB power driver, and mounting hardware.
+transformer from a second ATX supply, a PCB driver board, and mounting hardware.
 
-Most of the parts are available on eBay.
+Most parts are available on eBay.
 
 Not counting the two ATX power supplies, a complete system can be made for around $60USD, more or less, depending on how good you are at scavenging.
 
 [Build the ultrasonic system](Building)
 [Ultrasonic Projects](Projects)
 
-[[Images/FullSystem1.jpg|align=left|frame|alt=Example system]]
-[[Images/FullSystem2.jpg|align=left|frame|alt=Another example system]]
+
+Typical setup    |  Reaction chamber setup
+:-------------------------:|:-------------------------:
+<img src="Images/FullSystem1.jpg" alt="Drawing" width="300"/>  |  <img src="Images/FullSystem2.jpg" alt="Drawing" width="300"/>
+
+
+
+Levitation Demo |  Emulsion mixing demo
+:-------------------------:|:-------------------------:
+[![Ultrasonic Levitation](Images/LevitationVideoCover.jpg)](http://www.youtube.com/watch?v=GgWMPX8J9LI "Ultrasonic Levitation") | [![Emulsion mixing](Images/EmulsionVideoCover.jpg)](https://www.youtube.com/watch?v=GsW30WrPEN0&feature=youtu.be "Emulsion mixing")
