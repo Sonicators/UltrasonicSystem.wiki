@@ -22,10 +22,10 @@ Not counting the two ATX power supplies, a complete system can be made for aroun
 
 Typical setup    |  Reaction chamber setup
 :-------------------------:|:-------------------------:
-<img src="Images/FullSystem1.jpg" alt="Drawing" width="300"/>  |  <img src="Images/FullSystem2.jpg" alt="Drawing" width="300"/>
+<img src="wiki/Images/FullSystem1.jpg" alt="Drawing" width="300"/>  |  <img src="wiki/Images/FullSystem2.jpg" alt="Drawing" width="300"/>
 
 
 
 Levitation Demo |  Emulsion mixing demo
 :-------------------------:|:-------------------------:
-[![Ultrasonic Levitation](Images/LevitationVideoCover.jpg)](http://www.youtube.com/watch?v=GgWMPX8J9LI "Ultrasonic Levitation") | [![Emulsion mixing](Images/EmulsionVideoCover.jpg)](https://www.youtube.com/watch?v=GsW30WrPEN0&feature=youtu.be "Emulsion mixing")
+[![Ultrasonic Levitation](wiki/Images/LevitationVideoCover.jpg)](http://www.youtube.com/watch?v=GgWMPX8J9LI "Ultrasonic Levitation") | [![Emulsion mixing](wiki/Images/EmulsionVideoCover.jpg)](https://www.youtube.com/watch?v=GsW30WrPEN0&feature=youtu.be "Emulsion mixing")
